@@ -1,0 +1,104 @@
+body
+ {
+background: linear-gradient( #d80174,  #ff00d9);
+padding: 0;
+margin: 0;
+}
+img {
+    object-fit: cover;
+
+    align-items: center;
+}
+.Vcola {
+  
+    font-family: fantasy;
+    font-size: 100px;
+    display: flex;
+    filter: drop-shadow(4px 4px 5px #ff00d9);
+    color: #ff00d9;
+    padding-left: 500px;
+    padding-top: 100px;
+    padding-right: 301px;
+    
+    
+}
+.vcola {
+      animation: slideRight  2s  alternate; 
+      padding-top: 50px;
+}
+
+@keyframes slideRight 
+{
+
+0% {
+    transform: translateX(50px);opacity: 0;;
+}
+100% {
+    transform: translateX(0px);opacity: 1;
+}
+
+}
+
+.v7 {
+    animation: SlideLeft 0.5s alternate;
+}
+@keyframes SlideLeft {
+    0% {
+        transform:translateX(-90px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+.v71 {
+    display: flex;
+}
+.v71 {
+  animation: fadeIn 2s ;
+}
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+.button {
+    font-family: fantasy;
+    background-color: rgba(255, 0, 149, 0.74);
+color: white;
+padding: 15px;
+border-radius: 8px;
+text-decoration: none;
+border: 2px solid  rgba(255, 0, 149, 0.74);
+transition: .3s;
+}
+.bigbutton {
+    display: flex;
+    border-radius: 10px;
+padding-left: 700px;
+
+}
+.button:hover {
+    background: transparent;
+    color:  rgba(255, 0, 149, 0.74);
+    text-decoration: none;
+}
+h1 {
+    color: #ff00d9;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 80px;
+    filter: drop-shadow(4px 4px 5px #ff00d9);
+    animation:slide 2s alternate;
+}
+@keyframes slide  {
+    0% {
+         transform: translateY(-40px);opacity: 0;
+        
+    }
+    100% {
+        transform: translateY(0px);opacity: 1;;
+    }
+}
